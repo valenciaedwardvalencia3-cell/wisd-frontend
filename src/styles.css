@@ -1,0 +1,372 @@
+/* Estilos globales de la aplicación */
+
+/* ===================================================== */
+/* 🌍 ESTRUCTURA GENERAL */
+/* ===================================================== */
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* ocupa toda la pantalla */
+}
+
+/* Contenedor principal React */
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Hace que el contenido empuje el footer */
+main {
+  flex: 1;
+}
+
+/* ===================================================== */
+/* 🔝 NAVBAR */
+/* ===================================================== */
+
+nav {
+  background: black;
+  padding: 15px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+/* Hover elegante */
+nav a:hover {
+  color: #ccc;
+}
+
+/* ===================================================== */
+/* 🖼️ LOGO */
+/* ===================================================== */
+
+.logo {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.logo img {
+  width: 300px;
+}
+
+/* ===================================================== */
+/* 🏠 INICIO */
+/* ===================================================== */
+
+.inicio {
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* Título principal */
+.inicio h1 {
+  font-size: 48px;
+}
+
+/* Texto */
+.inicio p {
+  color: #555;
+}
+
+/* Botones principales */
+.btn-wisd {
+  background: black;
+  color: white;
+  padding: 15px 30px;
+  margin: 15px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+/* ===================================================== */
+/* 🛍️ CATÁLOGO */
+/* ===================================================== */
+
+.productos {
+  text-align: center;
+  padding: 40px;
+}
+
+/* Contenedor tarjetas */
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+/* Tarjeta */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  height: 380px;
+
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  text-align: center;
+
+  transition: transform 0.3s;
+}
+
+/* Hover tarjeta */
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* Imagen uniforme */
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.card h3 {
+  margin: 10px 0 5px;
+  font-size: 18px;
+}
+
+.card p {
+  margin: 5px 0;
+  font-weight: bold;
+}
+
+/* Botón dentro de tarjeta */
+.card button {
+  margin-top: auto;
+  padding: 10px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+/* ===================================================== */
+/* 📝 FORMULARIOS (REGISTRO / LOGIN) */
+/* ===================================================== */
+
+.registro-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.registro-card {
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+
+  width: 100%;
+  max-width: 500px;
+
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+/* Título */
+.registro-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+.form input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+/* Focus */
+.form input:focus {
+  border-color: black;
+  outline: none;
+}
+
+/* Botón principal */
+.btn-registrar {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  height: 50px;
+
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+/* ===================================================== */
+/* 🌐 BOTONES SOCIALES (TRANSPARENTES + PROFESIONALES) */
+/* ===================================================== */
+
+.btn-social {
+  width: 100%;
+  padding: 14px;
+  height: 50px;
+  font-size: 16px;
+
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+
+  background: transparent;
+  transition: all 0.3s ease;
+}
+
+/* Hover suave */
+.btn-social:hover {
+  opacity: 0.95;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transform: translateY(-2px);
+}
+
+/* GOOGLE */
+.google {
+  color: #db4437;
+  border: 1px solid #db4437;
+}
+
+.google:hover {
+  background: #db4437;
+  color: white;
+}
+
+/* FACEBOOK */
+.facebook {
+  color: #3b5998;
+  border: 1px solid #3b5998;
+}
+
+.facebook:hover {
+  background: #3b5998;
+  color: white;
+}
+
+/* ===================================================== */
+/* 🔗 LINKS */
+/* ===================================================== */
+
+.link {
+  color: #0d6efd;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+/* ===================================================== */
+/* 🔥 HOVER GLOBAL (SIN AFECTAR SOCIALES) */
+/* ===================================================== */
+
+button:hover:not(.btn-social):not(.google):not(.facebook) {
+  background: #f0c040 !important;
+  color: #111 !important;
+  font-weight: 500;
+}
+
+/* ===================================================== */
+/* 💳 PAGO */
+/* ===================================================== */
+
+.pago-container {
+  max-width: 500px;
+  margin: 60px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.pago-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.pago-container input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* Botón pago */
+.pago-container button {
+  width: 100%;
+  padding: 12px;
+
+  background: #111;
+  color: white;
+
+  border: none;
+  border-radius: 6px;
+
+  font-weight: bold;
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+/* 🔥 FORZAR BOTONES PERFECTOS SOLO EN FORMULARIOS */
+
+.registro-page button {
+  width: 100%;
+  height: 50px;
+
+  display: flex;              
+  align-items: center;        /* 🔥 centra vertical */
+  justify-content: center;    /* 🔥 centra horizontal */
+
+  gap: 8px; /* 🔥 separa icono del texto */
+  padding: 0;                 /* 🔥 elimina diferencias */
+  box-sizing: border-box;
+}
+
+/* ===================================================== */
+/* 🔻 FOOTER */
+/* ===================================================== */
+
+footer {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: auto;
+
+  font-size: 14px;
+  letter-spacing: 1px;
+
+  box-shadow: 0 -2px 10px rgba(0,0,0,0.2);
+}
